@@ -31,8 +31,8 @@
 # line can carry a comment of its own, because rubocop's Cask/StanzaGrouping cop treats
 # a comment as a group break and then demands blank lines that the same cop rejects.
 cask "notchboard" do
-  version "1.2"
-  sha256 "bf992aafce15653b52c0f79af820eb81c66ece77fcbfb012be8afe7ae609a006"
+  version "1.3"
+  sha256 "862a37ac7a3fa7954790ed13750213fb4d308cbce320dd4cb54f038322a3214c"
 
   url "https://github.com/thepearl/notchboard/releases/download/v#{version}/notchboard-#{version}.zip"
   name "Notchboard"
